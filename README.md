@@ -88,7 +88,7 @@ You typed: echo hello
 ## Compilation
 
 ```bash
-gcc -o kalmish main.c shell.c
+make
 ./kalmish
 ```
 
