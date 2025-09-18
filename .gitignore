@@ -1,0 +1,35 @@
+# Compiled object files
+*.o
+*.obj
+
+# Executables
+kalmish
+*.exe
+*.out
+
+# Backup and temporary files
+*~
+*.swp
+*.tmp
+*.bak
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDE / editor files
+.vscode/
+.idea/
+*.code-workspace
+
+# CMake / build directories (if used)
+build/
+CMakeFiles/
+CMakeCache.txt
+Makefile.user
+
+# Other
+*.stackdump
